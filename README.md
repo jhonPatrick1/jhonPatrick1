@@ -12,6 +12,22 @@
 - 🚀 **Foco Principal** | Desarrollo Full-Stack moderno construyendo aplicaciones B2B en tiempo real, desde la pasarela del cliente hasta el panel administrativo.
 - 🛠️ **Habilidades** | Sincronización de bases de datos en vivo (WebSockets), diseño de algoritmos de disponibilidad dinámica, automatización de procesos y arquitecturas cliente-servidor.
 
+<div align="center">
+  <table align="center">
+    <tr>
+      <td align="center" width="100%">
+        <h3>🏢 Z-Index Studio — Proyectos en Producción</h3>
+        <p>
+          A través de mi agencia <b>Z-Index Studio</b> he desarrollado y desplegado <b>6 proyectos en producción</b> para clientes reales (repositorios privados por confidencialidad), abarcando plataformas web a medida, paneles administrativos y automatización de procesos.
+        </p>
+        <img src="https://img.shields.io/badge/6_Proyectos_en_Producci%C3%B3n-0D1B32?style=for-the-badge" alt="6 Proyectos en Producción">
+        &nbsp;&nbsp;
+        <img src="https://img.shields.io/badge/%F0%9F%94%92_Repositorios_Privados-334155?style=for-the-badge" alt="Repositorios Privados">
+      </td>
+    </tr>
+  </table>
+</div>
+
 ---
 
 ## 🛠️ Tecnologías y Herramientas
@@ -90,9 +106,11 @@
         <b>🔹 Stack:</b> Next.js, TypeScript, Tailwind CSS, Supabase, Gemini.<br>
         <b>🔹 Arquitectura:</b> Recuperación de fragmentos (RAG) integrada con modelo generativo.
       </p>
-      <a href="https://github.com/jhonPatrick1/companero-escrituras" target="_blank">
-        <img src="https://img.shields.io/badge/Ver_Repositorio-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+      <a href="https://companero-escrituras.vercel.app/" target="_blank">
+        <img src="https://img.shields.io/badge/Probar_Aplicaci%C3%B3n_en_Vivo-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Site">
       </a>
+      &nbsp;
+      <img src="https://img.shields.io/badge/%F0%9F%94%92_C%C3%B3digo_Privado-334155?style=for-the-badge" alt="Código Privado">
     </td>
   </tr>
 </table>
