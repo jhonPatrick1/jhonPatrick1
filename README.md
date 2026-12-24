@@ -16,14 +16,14 @@
   <table align="center">
     <tr>
       <td align="center" width="100%">
-        <img src="./logo%20index%20(2).png" width="120" alt="Z-Index Studio Logo" /><br />
-        <h3>🏢 Z-Index Studio — Proyectos en Producción</h3>
+        <img src="./logo%20index%20(2).png" width="280" alt="Z-Index Studio Logo" /><br />
+        <h3>Z-Index Studio — Proyectos en Producción</h3>
         <p>
           A través de mi agencia <b>Z-Index Studio</b> he desarrollado y desplegado <b>6 proyectos en producción</b> para clientes reales (repositorios privados por confidencialidad), abarcando plataformas web a medida, paneles administrativos y automatización de procesos.
         </p>
         <img src="https://img.shields.io/badge/6_Proyectos_en_Producci%C3%B3n-0D1B32?style=for-the-badge" alt="6 Proyectos en Producción">
         &nbsp;&nbsp;
-        <img src="https://img.shields.io/badge/%F0%9F%94%92_Repositorios_Privados-334155?style=for-the-badge" alt="Repositorios Privados">
+        <img src="https://img.shields.io/badge/Repositorios_Privados-334155?style=for-the-badge" alt="Repositorios Privados">
       </td>
     </tr>
   </table>
