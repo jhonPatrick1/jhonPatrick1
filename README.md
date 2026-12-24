@@ -16,7 +16,7 @@
   <table align="center">
     <tr>
       <td align="center" width="100%">
-        <img src="./logo%20index%20(2).png" width="280" alt="Z-Index Studio Logo" /><br />
+        <img src="./logo%20index%20(2).png" width="480" alt="Z-Index Studio Logo" /><br />
         <h3>Z-Index Studio — Proyectos en Producción</h3>
         <p>
           A través de mi agencia <b>Z-Index Studio</b> he desarrollado y desplegado <b>6 proyectos en producción</b> para clientes reales (repositorios privados por confidencialidad), abarcando plataformas web a medida, paneles administrativos y automatización de procesos.
