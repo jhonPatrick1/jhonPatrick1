@@ -8,7 +8,7 @@
 
 ## 👤 Sobre Mí
 
-- 🎓 **Educación** | Estudiante de Ingeniería de Sistemas (7mo ciclo) enfocado en la arquitectura de software escalable.
+- 🎓 **Educación** | Estudiante de Ingeniería de Sistemas (8vo ciclo) enfocado en la arquitectura de software escalable.
 - 🚀 **Foco Principal** | Desarrollo Full-Stack moderno construyendo aplicaciones B2B en tiempo real, desde la pasarela del cliente hasta el panel administrativo.
 - 🛠️ **Habilidades** | Sincronización de bases de datos en vivo (WebSockets), diseño de algoritmos de disponibilidad dinámica, automatización de procesos y arquitecturas cliente-servidor.
 
@@ -26,9 +26,17 @@
 ### Backend, Base de Datos & Entornos
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+
+### IA & Automatización
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
 ---
 
@@ -67,6 +75,31 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
+      <h3>💳 Gestor de Tarjetas de Crédito</h3>
+      <p align="left">
+        App web para control de tarjetas (BCP, CMR, iO): ciclos de facturación, desgravamen, analítica mensual, exportación CSV y lectura de vouchers en imagen.<br><br>
+        <b>🔹 Stack:</b> Next.js, TypeScript, Tailwind CSS, Supabase, Vercel.<br>
+        <b>🔹 Automatización:</b> Webhook en Google Apps Script conectado a Gmail para parsear notificaciones bancarias (BCP, iO, Falabella, Culqi).
+      </p>
+      <img src="https://img.shields.io/badge/%F0%9F%94%92_C%C3%B3digo_Privado-334155?style=for-the-badge" alt="Código Privado">
+    </td>
+    <td align="center" width="50%">
+      <h3>📖 Compañero de Escrituras</h3>
+      <p align="left">
+        Chat inteligente sobre escrituras con búsqueda semántica (RAG) para respuestas contextualizadas en tiempo real.<br><br>
+        <b>🔹 Stack:</b> Next.js, TypeScript, Tailwind CSS, Supabase, Gemini.<br>
+        <b>🔹 Arquitectura:</b> Recuperación de fragmentos (RAG) integrada con modelo generativo.
+      </p>
+      <a href="https://github.com/jhonPatrick1/companero-escrituras" target="_blank">
+        <img src="https://img.shields.io/badge/Ver_Repositorio-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+      </a>
+    </td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
       <a href="https://github.com/jhonPatrick1/Sistema-LaTarima">
         <img src="./tarima-fondo.jpg" width="80%" alt="La Tarima"/><br />
         <b>La Tarima - Gestión de Hamburguesería</b>
@@ -93,7 +126,7 @@
       <p align="left">
         Agente inteligente full-stack desarrollado como entrega oficial para el <b>Challenge Alura (Oracle ONE - AI for Tech)</b>, integrado como motor operativo de mi agencia <b>Z-Index Studio</b>.<br><br>
         <b>🔹 Stack:</b> Next.js, TypeScript, Tailwind CSS, Google Gemini API & Vercel.<br>
-        <b>🔹 Arquitectura RAG & Multimodal:</b> Procesamiento directo de documentación técnica y manuales operativos en formato PDF para responder consultas de negocio en tiempo real.<br>
+        <b>🔹 Procesamiento Multimodal:</b> Envío directo de documentación técnica y manuales operativos en formato PDF a Gemini para responder consultas de negocio en tiempo real.<br>
         <b>🔹 Motor Financiero:</b> Automatización de explicaciones sobre el método de amortización alemán, flujos de liquidez y protocolos de capital.
       </p>
       <div align="center">
@@ -110,9 +143,9 @@
 </table>
 
 ---
-  
+
 ## 📫 ¡Conectemos!
 
-<a href="https://linkedin.com/in/jhon-patrick-cali-023332261" target="_blank">
+<a href="https://www.linkedin.com/in/jhon-patrick/" target="_blank">
   <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
